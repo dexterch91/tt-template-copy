@@ -1,20 +1,26 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works. AND Gate
+This project implements a two-input AND gate.
+
+Input A is connected to ui[0].
+Input B is connected to ui[1].
+The output is connected to uo[0].
+
+The output is HIGH only when both inputs are HIGH.
+No clock or reset is required.
 
 ## How to test
 
-Explain how to use your project. Test accordingly
+Apply the following input combinations:
+
+| A (ui[0]) | B (ui[1]) | Output (uo[0]) |
+|-----------|-----------|----------------|
+| 0         | 0         | 0              |
+| 0         | 1         | 0              |
+| 1         | 0         | 0              |
+| 1         | 1         | 1              |
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+No external hardware is required for simulation.
+An LED with a suitable series resistor can indicate the output on hardware.
